@@ -4,7 +4,7 @@ public class TestEmpleado {
 
         // Creamos un gerente y un desarrollador y los mostramos
         Gerente gerente = new Gerente("Laura", 2500, "Dirección", 500);
-        Desarrollador desarrollador = new Desarrollador("Carlos", 1900, "Informática", "Java");
+        Desarrollador desarrollador = new Desarrollador("Carlos", 1800, "Informática", "Java");
 
         gerente.mostrarInformacion();
         desarrollador.mostrarInformacion();
